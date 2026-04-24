@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff8f0;
+  color: #5c4033;
+}
+
+/* HEADER */
+header {
+  background-color: #9b1b30;
+  color: #fff8f0;
+  text-align: center;
+  padding: 20px;
+}
+
+header img {
+  width: 80px;
+}
+
+header h1 {
+  font-family: "Dancing Script", cursive;
+  font-size: 40px;
+  margin: 0;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #fff8f0;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #d4b996;
+}
+
+/* MAIN CONTENT */
+main {
+  padding: 20px;
+}
+
+section {
+  background-color: #ffffff;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #9b1b30;
+  font-family: "Dancing Script", cursive;
+}
+
+/* IMAGES */
+img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #5c4033;
+  color: #fff8f0;
+}
